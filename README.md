@@ -16,6 +16,23 @@ If you don't have the necessary software installed to run IPython Notebook, don'
 
 For example, if you want to view the notebook in the `wheres-waldo-path-optimization` directory, copy the [full link](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/wheres-waldo-path-optimization/Where's%20Waldo%20path%20optimization.ipynb) to the notebook then paste it into [nbviewer](http://nbviewer.ipython.org/github/rhiever/Data-Analysis-and-Machine-Learning-Projects/blob/master/wheres-waldo-path-optimization/Where%27s%20Waldo%20path%20optimization.ipynb).
 
+## Usage
+
+You can get started by exploring the example data science notebook.
+
+### Example
+
+Open the [Example Machine Learning Notebook](example-data-science-notebook/Example%20Machine%20Learning%20Notebook.ipynb) to see a complete example using the Iris dataset.
+
+The notebook demonstrates common steps in a data science workflow, including:
+
+* Loading and exploring data
+* Visualizing the dataset
+* Training a machine learning model
+* Evaluating the model
+
+You can also explore the other project directories for additional data analysis and machine learning examples.
+
 ## License
 
 ### Instructional Material
